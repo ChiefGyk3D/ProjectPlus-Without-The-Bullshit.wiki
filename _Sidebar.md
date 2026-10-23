@@ -1,0 +1,42 @@
+**[Home](Home)**
+
+**Exam objectives**
+- [1.0 Project Management Concepts (33%)](1.0-Project-Management-Concepts)
+  - [1.1 Characteristics of a project, methodologies and frameworks](1.1-Characteristics-of-a-project-methodologies-and-frameworks)
+  - [1.2 Agile vs Waterfall](1.2-Agile-vs-Waterfall)
+  - [1.3 Change control process](1.3-Change-control-process)
+  - [1.4 Risk management](1.4-Risk-management)
+  - [1.5 Issue management](1.5-Issue-management)
+  - [1.6 Schedule development and management](1.6-Schedule-development-and-management)
+  - [1.7 Quality management vs performance management](1.7-Quality-management-vs-performance-management)
+  - [1.8 Communication management](1.8-Communication-management)
+  - [1.9 Meeting management](1.9-Meeting-management)
+  - [1.10 Team and resource management](1.10-Team-and-resource-management)
+  - [1.11 Procurement and vendor selection](1.11-Procurement-and-vendor-selection)
+- [2.0 Project Life Cycle Phases (30%)](2.0-Project-Life-Cycle-Phases)
+  - [2.1 Discovery / concept preparation artifacts](2.1-Discovery-concept-preparation-artifacts)
+  - [2.2 Initiation phase](2.2-Initiation-phase)
+  - [2.3 Planning phase](2.3-Planning-phase)
+  - [2.4 Execution phase](2.4-Execution-phase)
+  - [2.5 Closing phase](2.5-Closing-phase)
+- [3.0 Tools and Documentation (19%)](3.0-Tools-and-Documentation)
+  - [3.1 Tools used throughout the project life cycle](3.1-Tools-used-throughout-the-project-life-cycle)
+  - [3.2 Project management productivity tools](3.2-Project-management-productivity-tools)
+  - [3.3 Quality and performance charts](3.3-Quality-and-performance-charts)
+- [4.0 Basics of IT and Governance (18%)](4.0-Basics-of-IT-and-Governance)
+  - [4.1 Environmental, social and governance (ESG)](4.1-Environmental-social-and-governance-ESG)
+  - [4.2 Information security concepts](4.2-Information-security-concepts)
+  - [4.3 Compliance and privacy](4.3-Compliance-and-privacy)
+  - [4.4 Basic IT concepts](4.4-Basic-IT-concepts)
+  - [4.5 Operational change control during an IT project](4.5-Operational-change-control-during-an-IT-project)
+
+**Cram**
+- [Cheat sheet](Cheat-sheet)
+- [Gaps from the book](Gaps-from-the-book)
+- [Practice questions](Practice-questions)
+
+**More**
+- [Mind map](Mind-map)
+- [Flashcards](Flashcards)
+- [How this is built](How-this-is-built)
+- [Read it as a site](https://chiefgyk3d.github.io/ProjectPlus-Without-The-Bullshit/)
