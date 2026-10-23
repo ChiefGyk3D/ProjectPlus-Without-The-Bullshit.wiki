@@ -12,6 +12,14 @@ Prefer a sidebar and search? Read it as a [site](https://chiefgyk3d.github.io/Pr
 | Test yourself | [Practice questions](Practice-questions), forty scenarios with an answer key |
 | Cram the night before | [Cheat sheet](Cheat-sheet) and [Gaps from the book](Gaps-from-the-book) |
 
+## Why this exists
+
+I have worked in the field for years, and I think the Project+ cert is dumb: it takes things people do every day and overcomplicates the language to seem more difficult than it is. I still need the paper, though, and the paper is gated by that vocabulary, so this guide translates it back into what the work actually is and says plainly where the objectives skip something the exam asks anyway.
+
+And yes, I see the irony. I built a study guide for an exam that tests Agile by running the repo like an Agile project, an issue for every change, small pull requests, a CI gate, and merge when green, so I practiced the thing the exam wants me to define while building the thing that helps me define it.
+
+
+
 This guide covers every PK0-005 exam objective (1.1 through 4.5) in the official objective order, with a definition and an exam tip for each term. Learn the terms in order, then use the [gaps](Gaps-from-the-book) and the [cheat sheet](Cheat-sheet) (formulas, acronyms, easily confused pairs) for last-minute review. The gaps section was cross-checked against the CompTIA Project+ All-in-One Exam Guide (PK0-005), including its exam tips and its Critical Exam Information appendix.
 
 | Domain | Weight | What it tests |
